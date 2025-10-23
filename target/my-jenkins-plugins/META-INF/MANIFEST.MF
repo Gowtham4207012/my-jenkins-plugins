@@ -1,0 +1,21 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.0
+Build-Jdk-Spec: 21
+Specification-Title: my-jenkins-plugins
+Specification-Version: 1.0
+Implementation-Title: my-jenkins-plugins
+Implementation-Version: 1.0-SNAPSHOT
+Group-Id: com.devops.plugins
+Artifact-Id: my-jenkins-plugins
+Short-Name: my-jenkins-plugins
+Long-Name: my-jenkins-plugins
+Plugin-Version: 1.0-SNAPSHOT (private-10/23/2025 17:41-gtham)
+Hudson-Version: 2.426.3
+Jenkins-Version: 2.426.3
+Plugin-Developers: 
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/plugin-pom.gi
+ t/my-jenkins-plugins
+Plugin-ScmTag: plugin-4.79
+Plugin-ScmUrl: https://github.com/jenkinsci/plugin-pom/my-jenkins-plugin
+ s
+

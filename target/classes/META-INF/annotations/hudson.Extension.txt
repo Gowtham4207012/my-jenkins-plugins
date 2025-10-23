@@ -1,0 +1,4 @@
+# informational; use java -jar sezpoz.jar to see authoritative contents
+com.devops.plugins.integrations.SlackNotifier$DescriptorImpl
+com.devops.plugins.notifications.JiraIntegration$DescriptorImpl
+com.devops.plugins.reporting.BuildReport$DescriptorImpl

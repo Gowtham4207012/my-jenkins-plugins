@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<l:dependencies xmlns:l='licenses' groupId='com.devops.plugins' artifactId='my-jenkins-plugins' version='1.0-SNAPSHOT'><l:dependency name='my-jenkins-plugins' groupId='com.devops.plugins' artifactId='my-jenkins-plugins' version='1.0-SNAPSHOT' url=''><l:description>The Jenkins Plugins Parent POM Project</l:description></l:dependency><l:dependency name='Guava InternalFutureFailureAccess and InternalFutures' groupId='com.google.guava' artifactId='failureaccess' version='1.0.2' url='https://github.com/google/guava/failureaccess'><l:description>Contains
+    com.google.common.util.concurrent.internal.InternalFutureFailureAccess and
+    InternalFutures. Most users will never need to use this artifact. Its
+    classes are conceptually a part of Guava, but they're in this separate
+    artifact so that Android libraries can use them without pulling in all of
+    Guava (just as they can use ListenableFuture by depending on the
+    listenablefuture artifact).</l:description><l:license name='The Apache Software License, Version 2.0' url='http://www.apache.org/licenses/LICENSE-2.0.txt'/></l:dependency><l:dependency name='Type arithmetic library for Java5' groupId='org.jvnet' artifactId='tiger-types' version='2.2' url=''><l:description/><l:license name='CDDL/GPLv2 dual license' url='http://www.opensource.org/licenses/cddl1.php'/></l:dependency><l:dependency name='Checker Qual' groupId='org.checkerframework' artifactId='checker-qual' version='3.42.0' url='https://checkerframework.org/'><l:description>checker-qual contains annotations (type qualifiers) that a programmer
+writes to specify Java code for type-checking by the Checker Framework.</l:description><l:license name='The MIT License' url='http://opensource.org/licenses/MIT'/></l:dependency><l:dependency name='asm5' groupId='org.kohsuke' artifactId='asm5' version='5.0.1' url='http://kohsuke.org/'><l:description>ObjectWeb ASM package-renamed to isolate incompatibilities between major versions</l:description><l:license name='BSD License' url='http://asm.ow2.org/license.html'/></l:dependency><l:dependency name='Guava ListenableFuture only' groupId='com.google.guava' artifactId='listenablefuture' version='9999.0-empty-to-avoid-conflict-with-guava' url='https://github.com/google/guava/listenablefuture'><l:description>An empty artifact that Guava depends on to signal that it is providing
+    ListenableFuture -- but is also available in a second "version" that
+    contains com.google.common.util.concurrent.ListenableFuture class, without
+    any other Guava classes. The idea is:
+
+    - If users want only ListenableFuture, they depend on listenablefuture-1.0.
+
+    - If users want all of Guava, they depend on guava, which, as of Guava
+    27.0, depends on
+    listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-...
+    version number is enough for some build systems (notably, Gradle) to select
+    that empty artifact over the "real" listenablefuture-1.0 -- avoiding a
+    conflict with the copy of ListenableFuture in guava itself. If users are
+    using an older version of Guava or a build system other than Gradle, they
+    may see class conflicts. If so, they can solve them by manually excluding
+    the listenablefuture artifact or manually forcing their build systems to
+    use 9999.0-....</l:description><l:license name='The Apache Software License, Version 2.0' url='http://www.apache.org/licenses/LICENSE-2.0.txt'/></l:dependency><l:dependency name='error-prone annotations' groupId='com.google.errorprone' artifactId='error_prone_annotations' version='2.26.1' url='https://errorprone.info/error_prone_annotations'><l:description>Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.</l:description><l:license name='Apache 2.0' url='http://www.apache.org/licenses/LICENSE-2.0.txt'/></l:dependency><l:dependency name='Guava: Google Core Libraries for Java' groupId='com.google.guava' artifactId='guava' version='33.2.1-jre' url='https://github.com/google/guava'><l:description>Guava is a suite of core and expanded libraries that include
+    utility classes, Google's collections, I/O classes, and
+    much more.</l:description><l:license name='Apache License, Version 2.0' url='http://www.apache.org/licenses/LICENSE-2.0.txt'/></l:dependency><l:dependency name='JSON in Java' groupId='org.json' artifactId='json' version='20240303' url='https://github.com/douglascrockford/JSON-java'><l:description>JSON is a light-weight, language independent, data interchange format.
+        See http://www.JSON.org/
+
+        The files in this package implement JSON encoders/decoders in Java.
+        It also includes the capability to convert between JSON and XML, HTTP
+        headers, Cookies, and CDL.
+
+        This is a reference implementation. There are a large number of JSON packages
+        in Java. Perhaps someday the Java community will standardize on one. Until
+        then, choose carefully.</l:description><l:license name='Public Domain' url='https://github.com/stleary/JSON-java/blob/master/LICENSE'/></l:dependency><l:dependency name='J2ObjC Annotations' groupId='com.google.j2objc' artifactId='j2objc-annotations' version='3.0.0' url='https://github.com/google/j2objc/'><l:description>A set of annotations that provide additional information to the J2ObjC
+    translator to modify the result of translation.</l:description><l:license name='Apache License, Version 2.0' url='http://www.apache.org/licenses/LICENSE-2.0.txt'/></l:dependency><l:dependency name='Stapler' groupId='org.kohsuke.stapler' artifactId='stapler' version='1.263' url='https://stapler.kohsuke.org/stapler/'><l:description>Stapler HTTP request handling engine</l:description><l:license name='2-clause BSD license' url='https://opensource.org/licenses/BSD-2-Clause'/></l:dependency><l:dependency name='javax.annotation API' groupId='javax.annotation' artifactId='javax.annotation-api' version='1.2' url='http://jcp.org/en/jsr/detail?id=250'><l:description>Common Annotations for the JavaTM Platform API</l:description><l:license name='CDDL + GPLv2 with classpath exception' url='https://glassfish.dev.java.net/nonav/public/CDDL+GPL.html'/></l:dependency></l:dependencies>

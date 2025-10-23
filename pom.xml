@@ -1,0 +1,111 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+	<parent>
+	    <groupId>org.jenkins-ci.plugins</groupId>
+	    <artifactId>plugin</artifactId>
+	    <version>4.79</version>
+	</parent>
+
+
+  <groupId>com.devops.plugins</groupId>
+  <artifactId>my-jenkins-plugins</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>hpi</packaging>
+
+	<properties>
+	    <jenkins.version>2.426.3</jenkins.version> <!-- Stable LTS -->
+	    <java.level>11</java.level>  <!-- or 17, depending on your Jenkins -->
+	</properties>
+
+
+	<repositories>
+	    <repository>
+	        <id>jenkins-releases</id>
+	        <url>https://repo.jenkins-ci.org/releases/</url>
+	    </repository>
+	    <repository>
+	        <id>jenkins-public</id>
+	        <url>https://repo.jenkins-ci.org/public/</url>
+	    </repository>
+	</repositories>
+	
+
+
+  <pluginRepositories>
+    <pluginRepository>
+      <id>jenkins-public</id>
+      <url>https://repo.jenkins-ci.org/public/</url>
+    </pluginRepository>
+  </pluginRepositories>
+
+	<dependencyManagement>
+	    <dependencies>
+	        <!-- Force Guava version -->
+	        <dependency>
+	            <groupId>com.google.guava</groupId>
+	            <artifactId>guava</artifactId>
+	            <version>33.2.1-jre</version>
+	        </dependency>
+	
+	        <!-- Force Error Prone Annotations version -->
+	        <dependency>
+	            <groupId>com.google.errorprone</groupId>
+	            <artifactId>error_prone_annotations</artifactId>
+	            <version>2.26.1</version>
+	        </dependency>
+	    </dependencies>
+	</dependencyManagement>
+
+
+	  <dependencies>
+	    <dependency>
+	      <groupId>org.jenkins-ci.main</groupId>
+	      <artifactId>jenkins-core</artifactId>
+	      <version>${jenkins.version}</version>
+	      <scope>provided</scope>
+	    </dependency>
+	    
+	    <dependency>
+	        <groupId>com.google.guava</groupId>
+	        <artifactId>guava</artifactId>
+	        <version>33.2.1-jre</version>
+	    </dependency>
+	    <dependency>
+	        <groupId>com.google.errorprone</groupId>
+	        <artifactId>error_prone_annotations</artifactId>
+	        <version>2.26.1</version>
+	    </dependency>
+	
+	    <!-- Explicit stapler that works with parent; scope provided -->
+	    <dependency>
+		    <groupId>org.kohsuke.stapler</groupId>
+		    <artifactId>stapler</artifactId>
+		    <version>1.263</version>
+		</dependency>
+	
+	
+	    <!-- helper for JSON (optional) -->
+	    <dependency>
+	      <groupId>org.json</groupId>
+	      <artifactId>json</artifactId>
+	      <version>20240303</version>
+	    </dependency>
+	  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.jenkins-ci.tools</groupId>
+        <artifactId>maven-hpi-plugin</artifactId>
+        <version>3.48</version>
+        <extensions>true</extensions>
+      </plugin>
+      
+    </plugins>
+  </build>
+</project>

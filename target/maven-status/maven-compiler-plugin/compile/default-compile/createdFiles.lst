@@ -1,0 +1,11 @@
+com\devops\plugins\reporting\BuildReport$DescriptorImpl.class
+com\devops\plugins\notifications\JiraIntegration$DescriptorImpl.class
+com\devops\plugins\notifications\JiraIntegration.stapler
+META-INF\annotations\hudson.Extension.txt
+com\devops\plugins\integrations\SlackNotifier.class
+com\devops\plugins\notifications\JiraIntegration.class
+com\devops\plugins\integrations\SlackNotifier.stapler
+com\devops\plugins\integrations\SlackNotifier$DescriptorImpl.class
+com\devops\plugins\reporting\BuildReport.stapler
+META-INF\annotations\hudson.Extension
+com\devops\plugins\reporting\BuildReport.class

@@ -1,0 +1,5 @@
+<?jelly escape-by-default='true'?>
+<div>
+    <h2>My Jenkins Plugin</h2>
+    <p>This plugin integrates Jenkins with Slack and Jira, and provides build reporting features.</p>
+</div>
